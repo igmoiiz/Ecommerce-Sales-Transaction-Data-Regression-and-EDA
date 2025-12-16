@@ -133,6 +133,6 @@ python main.py
 
 ------------------------------------------------------------------------
 
-## Author
+## Author - Moiz Baloch
 
 Generated for **E-commerce Sales Prediction Project**
